@@ -7,9 +7,10 @@ I had a lot of issues connecting the Raspberry Pi to the Matrice 100, but I fina
 ## Common:
 
 * Make sure the Onboard SDK files downloaded are correct. It should be branch **3.2** for Raspberry Pi 3, and branch **raspberrypi-support** for Raspberry Pi 2. The newest branch 3.3 doesn't support the Matrice 100.
-* Make sure the **UserConfig.txt** is correctly updated with the App ID and Key. Make sure the baudrate in this file matches the one in DJI Assistant 2's SDK tab. Make sure the device is correct (if you are using a USB to TTL, device is** /dev/ttyUSB0**; if you are using GPIO serial port pins, device is **/dev/ttyS0** for RPi3 and **/dev/ttyAMA0** for RPi2).
+* Make sure the **UserConfig.txt** is correctly updated with the App ID and Key. Make sure the baudrate in this file matches the one in DJI Assistant 2's SDK tab. Make sure the device is correct (if you are using a USB to TTL, device is** /dev/ttyUSB0**; if you are using GPIO serial port pins, device is **/dev/ttyS0** (also try **/dev/serial0**) for RPi3 and **/dev/ttyAMA0** for RPi2).
 * Make sure "Enable API Control" is ticked off on DJI Assistant 2's SDK tab and that the controller is on Mode F.
 * Make sure you're allowed to write to the drone with **$ sudo usermod -a -G dialout $USER**.
+* Newer Versions of RPI 3 have UART Communication disabled by default. it has to be enabled in: /boot/config.txt by adding enable_uart=1 at the end of it.
 
 ## Other:
 
