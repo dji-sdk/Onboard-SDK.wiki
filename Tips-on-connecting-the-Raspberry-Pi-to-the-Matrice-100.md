@@ -19,7 +19,4 @@ I had a lot of issues connecting the Raspberry Pi to the Matrice 100, but I fina
 * If you are using 3.2 branch and **cannot cmake**, in contrib/DJIConfig.cmake, add **set(LSB_VER "14.04")** before the last block of if statements.
 * If you are continually getting an **activation error** like "Make sure DJI GO is turned on and connected to the internet so you can contact the server for activation," are you using an iOS phone? I initially used an **iOS** phone for activation but it's bugged. I used a friend's **Android** DJI GO app for activation and it worked.
 Hope this helps!
----
-
-Rev 2: Added info regarding 3.3 support for M100
 
