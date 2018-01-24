@@ -1,4 +1,4 @@
-Recently, there have been some queries regarding the reference that we use for Altitude in topics such as TOPIC_BARO_FUSED, TOPIC_ALTITUDE_FUSIONED, TOPIC_GPS_FUSED and TOPIC_GPS_DETAILS. Users were noticing relatively large negative values when the aircraft is on the ground. This post is the clarify the reference being used in these topics. 
+Recently, there have been some queries regarding the reference that we use for Altitude in topics such as `TOPIC_BARO_FUSED`, `TOPIC_ALTITUDE_FUSIONED`,`TOPIC_GPS_FUSED` and `TOPIC_GPS_DETAILS`. Users were noticing relatively large negative values when the aircraft is on the ground. This post is the clarify the reference being used in these topics. 
 
 `
 TOPIC_ALTITUDE_BAROMETER
