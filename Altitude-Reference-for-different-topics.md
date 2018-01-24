@@ -1,6 +1,6 @@
 Recently, there have been some queries regarding the reference that we use for Altitude in topics such as `TOPIC_BARO_FUSED`, `TOPIC_ALTITUDE_FUSIONED`,`TOPIC_GPS_FUSED` and `TOPIC_GPS_DETAILS`. Users were noticing relatively large negative values when the aircraft is on the ground. This post is the clarify the reference being used in these topics. 
 
-# ICAO
+###  ICAO
 
 `
 TOPIC_ALTITUDE_BAROMETER
@@ -22,7 +22,7 @@ Also keep in mind that Pressure altitude is prone to discrepancies between senso
 
 We recommend using TOPIC_ALTITUDE_FUSIONED if you would like to track the Altitude of the aircraft. We will be updating ROS "local position" to track this topic. Furthermore, we are working on exposing a TOPIC that will allow you to track the Homepoint Altitude. This will eventually allow you to calculate the height of the aircraft above takeoff point. 
 
-# WGS84
+### WGS84
 
 `
 TOPIC_GPS_POSITION
